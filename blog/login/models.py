@@ -8,3 +8,6 @@ class User(models.Model):
     last_name = models.CharField(max_length=200)
     age = models.PositiveIntegerField()
     balance = models.FloatField(default=0.0)
+
+class Role(models.Model):
+    role = models.CharField(max_length=200, unique=True)
