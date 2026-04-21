@@ -16,7 +16,7 @@ class UserForm(forms.ModelForm):
 class RoleForm(forms.ModelForm):
     class Meta:
         model = Role
-        fields = ['role']
+        fields = ['role']  
         labels = {
-            'role': 'Роль',
+            'role': 'Название'
         }

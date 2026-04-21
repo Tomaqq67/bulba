@@ -1,12 +1,86 @@
+/* Стили для таблиц */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+}
 
-    body { font-family: sans-serif; padding: 20px; color: #333; line-height: 1.4; }
-    .container { max-width: 800px; margin: 0 auto; }
-  
-    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
-    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
-    th { background: #f2f2f2; }
+th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: bold;
+}
 
-    form p { margin-bottom: 10px; }
-    input { padding: 5px; width: 100%; box-sizing: border-box; }
-    input[type="submit"] { width: auto; cursor: pointer; background: #eee; border: 1px solid #ccc; padding: 5px 15px; }
-    input[type="submit"]:hover { background: #ddd; }
+td {
+    padding: 10px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Стили для формы */
+.add-user-form {
+    max-width: 500px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.add-user-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.add-user-form input[type="text"],
+.add-user-form input[type="password"],
+.add-user-form input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.add-user-form input:focus {
+    outline: none;
+    border-color: #4CAF50;
+}
+
+.add-user-form input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.add-user-form input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* Стили для таблицы внутри формы */
+.add-user-form table {
+    margin-top: 0;
+}
+
+.add-user-form td {
+    border-bottom: 1px solid #eee;
+    padding: 10px 5px;
+}
+
+.add-user-form td:first-child {
+    width: 120px;
+    font-weight: bold;
+    vertical-align: top;
+    padding-top: 12px;
+}
+
+.add-user-form input {
+    width: 100%;
+    padding: 6px;
+}
