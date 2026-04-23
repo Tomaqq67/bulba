@@ -1,6 +1,10 @@
 from django.db import models
 
-# Create your models here.
+class Role(models.Model):
+    role = models.CharField(max_length=200, unique=True)
+    def __str__(self):
+        return self.role
+
 class User(models.Model):
     login = models.CharField(max_length=200, unique=True)
     password = models.CharField(max_length=200)
@@ -8,6 +12,4 @@ class User(models.Model):
     last_name = models.CharField(max_length=200)
     age = models.PositiveIntegerField()
     balance = models.FloatField(default=0.0)
-
-class Role(models.Model):
-    role = models.CharField(max_length=200, unique=True)
+    role = models.ForeignKey(Role, on_delete=models.CASCADE, null=True)

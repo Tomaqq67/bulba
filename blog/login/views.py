@@ -1,6 +1,7 @@
 from django.shortcuts import render, redirect
 from .models import User, Role
 from .forms import UserForm, RoleForm
+from .decorator import login_required, is_director, is_manager
 
 # Create your views here.
 
@@ -62,3 +63,15 @@ def login(request):
 def logout_view(request):
     request.session.flush()
     return redirect('/login')
+
+@login_required
+def for_authorized(request):
+    return render(request, 'page_for_authorized.html')
+
+@is_director
+def for_director(request):
+    return render(request, 'page_for_director.html')
+
+@is_manager
+def for_manager(request):
+    return render(request, 'page_for_manager.html')
